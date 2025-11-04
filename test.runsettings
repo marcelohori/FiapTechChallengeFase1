@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <RunConfiguration>
+    <!-- Isso desabilita a cria��o de um "AppDomain" separado 
+         para os testes, o que geralmente desativa o "shadow copying" 
+         e for�a os testes a rodar no processo principal. -->
+    <DisableAppDomain>true</DisableAppDomain>
+  </RunConfiguration>
+</RunSettings>
